@@ -6,12 +6,12 @@ Repositorio de prácticas del curso IFCT0134 de Ironhack.
  
 - **Nombre: Juan Pablo Espitia Aguilar**
 - **A qué me dedico: Customer service**
-- **Experiencia con datos o programación: Power Bi**
+- **Experiencia con datos o programación: Power Bi, no tengo mucho conocimiento de datos, solamente he realizado un curso de 4 meses en power BI, por lo que me relaciono con ciertos temas, pero no tengo mucha información como quisiera.**
 - **Qué espero del curso: Aprender todo lo realcionado con los datos, sacar el mayor conocimiento posible con el fin de enfocarme en ese sector laboral**
  
 ## Mi equipo
  
-- **Sistema operativo: Windows 11 pro  **
+- **Sistema operativo: Windows 11 pro**
 - **Memoria RAM: 8,00 GB**
  
 ## Big Data con mis palabras
